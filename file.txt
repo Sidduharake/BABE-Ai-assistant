@@ -1,8 +1,1 @@
 this is my community project
-i want to learn web development,and backend developer
-welcome to git lab 
-
-student management system:
-module1:login module
-module2:registration module
-module3:attendence module
