@@ -1,1 +1,5 @@
 this is my community project
+
+STUDENT MANAGEMENT SYSTEM
+module1:student login module
+module2:student attendence module
